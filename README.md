@@ -3,6 +3,13 @@
 Nextflow DSL2 pipeline that downloads Ensembl annotations and sequences,
 filters them (GFF/GTF/FASTA), queries BioMart and writes annotation summaries.
 
+[!WARNING]
+This version only works with Ensembl releases up to and including 116.
+Ensembl changed its file layout and naming, and BioMart is no longer
+supported by Ensembl, so later releases and the BioMart step
+(`--skip_biomart true` disables it) are not guaranteed to work.
+
+
 ## Documentation
 
 - `NEXTFLOW_QUICKSTART.md`: short step-by-step run
