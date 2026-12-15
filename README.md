@@ -35,3 +35,11 @@ NXF_HOME=/tmp/validannot_nxf_home nextflow run /path/to/nextflow/main.nf \
 ```
 
 After an interruption, rerun the same command with `-resume`.
+
+## License
+
+This software is dual-licensed. You may use, modify and redistribute it under
+the terms of either:
+
+- the GNU General Public License v3.0 (see `LICENSE.txt`), or
+- the CeCILL License v2 (see `LICENSE-CeCILL.txt`).
